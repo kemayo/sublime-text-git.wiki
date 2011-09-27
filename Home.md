@@ -6,24 +6,24 @@ I may add more, I may not. If you submit a pull request implementing something I
 
 # What's supported?
 
-![Command Palette](/images/palette.png)
+![Command Palette](images/palette.png)
 
 ## Log viewing
 
-![Log view](/images/log.png)
+![Log view](images/log.png)
 
 You can view the log, for the current file or for the whole repo.
 
-![Filtered log view](/images/log_filtered.png)
+![Filtered log view](images/log_filtered.png)
 
 You can use fuzzy matching on the log details while viewing the log to find interesting commits.
 
-![Commit details](/images/log_details.png)
+![Commit details](images/log_details.png)
 
 You can see more details about the given commit. This is either restricted to just your current file, or for all files in the repo, depending on how you got to it.
 
 ## Diff viewing
 
-![Diff view](/images/diff.png)
+![Diff view](images/diff.png)
 
 Show uncommitted changes in the current file or the whole repo. Displays with appropriate syntax highlighting.
