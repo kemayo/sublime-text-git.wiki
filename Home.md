@@ -27,3 +27,7 @@ You can see more details about the given commit. This is either restricted to ju
 ![Diff view](wiki/images/diff.png)
 
 Show uncommitted changes in the current file or the whole repo. Displays with appropriate syntax highlighting.
+
+## Blame
+
+Get an annotated version of the entire current file, or just the selected lines. (It's ugly now. I might fix it.)
