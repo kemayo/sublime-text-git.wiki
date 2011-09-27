@@ -4,6 +4,19 @@ I like being able to quickly ask my editor "what's the history of this file?", w
 
 I may add more, I may not. If you submit a pull request implementing something I missed, I'll almost certainly accept it.
 
+# Installation
+
+First, you need to have `git` installed and in your `$PATH`.
+
+Do this on OSX:
+
+    $ cd ~/Library/Application Support/Sublime Text 2/Packages/
+    $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
+
+...and it should work.
+
+If you're on Windows, well, I'm sure you can find the right directory. Or tell me what it is and I'll be happy to mention it here.
+
 # What's supported?
 
 ![Command Palette](wiki/images/palette.png)
