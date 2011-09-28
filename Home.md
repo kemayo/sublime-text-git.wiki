@@ -22,7 +22,7 @@ In Linux (Ubuntu like distros), do this:
 
 If you're on Windows 7:
 
-    Copy the directory to: "C:\Users\<username>\AppData\Roaming\Sublime Text\Packages"
+    Copy the directory to: "C:\Users\<username>\AppData\Roaming\Sublime Text 2\Packages"
 
 If you're on Windows XP:
 
