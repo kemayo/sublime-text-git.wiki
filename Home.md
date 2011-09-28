@@ -17,7 +17,7 @@ Do this on OSX:
 
 In Linux (Ubuntu like distros), do this:
 
-    $ cd .config/sublime-text-2/Packages/
+    $ cd ~/.config/sublime-text-2/Packages/
     $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
 
 If you're on Windows 7:
