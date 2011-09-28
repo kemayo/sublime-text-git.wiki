@@ -32,6 +32,12 @@ If you're on Windows XP:
 
 ![Command Palette](wiki/images/palette.png)
 
+## Status
+
+![Status display](wiki/images/status.png)
+
+Show the status of the repo. Chosing a file gives you a diff of it.
+
 ## Log viewing
 
 ![Log view](wiki/images/log.png)
@@ -54,4 +60,11 @@ Show uncommitted changes in the current file or the whole repo. Displays with ap
 
 ## Blame
 
+![Ugly blame view](wiki/images/blame.png)
+
 Get an annotated version of the entire current file, or just the selected lines. (It's ugly now. I might fix it.)
+
+## Quick Commit
+
+Add and commit the current file, after asking for a message.
+
