@@ -17,6 +17,8 @@ Do this on OSX:
 
 If you're on Windows, well, I'm sure you can find the right directory. Or tell me what it is and I'll be happy to mention it here.
 
+Windows 7 path is "C:\Users\<username>\AppData\Roaming\Sublime Text\Packages"
+
 # What's supported?
 
 ![Command Palette](wiki/images/palette.png)
