@@ -20,9 +20,13 @@ In Linux (Ubuntu like distros), do this:
     $ cd .config/sublime-text-2/Packages/
     $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
 
-If you're on Windows, well, I'm sure you can find the right directory. Or tell me what it is and I'll be happy to mention it here.
+If you're on Windows 7:
 
-Windows 7 path is "C:\Users\<username>\AppData\Roaming\Sublime Text\Packages"
+    Copy the directory to: "C:\Users\<username>\AppData\Roaming\Sublime Text\Packages"
+
+If you're on Windows XP:
+
+    Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
 # What's supported?
 
