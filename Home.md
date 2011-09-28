@@ -10,7 +10,7 @@ First, you need to have `git` installed and in your `$PATH`.
 
 Do this on OSX:
 
-    $ cd '~/Library/Application Support/Sublime Text 2/Packages/'
+    $ cd ~/Library/Application\ Support/Sublime\ Text 2/Packages/
     $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
 
 ...and it should work.
