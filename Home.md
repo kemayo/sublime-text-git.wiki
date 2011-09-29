@@ -6,25 +6,36 @@ I may add more, I may not. If you submit a pull request implementing something I
 
 # Installation
 
-First, you need to have `git` installed and in your `$PATH`.
+## Package Control
 
-Do this on OSX:
+The easiest way to install this is with [Package Control](http://wbond.net/sublime\_packages/package\_control).
+
+ * If you just went and installed Package Control, you probably need to restart Sublime Text 2 before doing this next bit.
+ * Bring up the Command Palette (Command+Shift+p on OS X, Control+Shift+p on Linux/Windows).
+ * Select "Package Control: Install Package" (it'll take a few seconds)
+ * Select Git when the list appears.
+
+Package Control will automatically keep Git up to date with the latest version.
+
+## More complex methods
+
+First, you need to have `git` installed and in your `$PATH`. Afterwards you may need to restart Sublime Text 2 before the plugin will work.
+
+### OSX
 
     $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
     $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
 
-...and it should work after you restart Sublime Text 2.
-
-In Linux (Ubuntu like distros), do this:
+### Linux (Ubuntu like distros)
 
     $ cd ~/.config/sublime-text-2/Packages/
     $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
 
-If you're on Windows 7:
+### Windows 7:
 
     Copy the directory to: "C:\Users\<username>\AppData\Roaming\Sublime Text 2\Packages"
 
-If you're on Windows XP:
+### Windows XP:
 
     Copy the directory to: "C:\Documents and Settings\<username>\Application Data\Sublime Text 2\Packages"
 
@@ -63,6 +74,16 @@ Show uncommitted changes in the current file or the whole repo. Displays with ap
 ![Ugly blame view](wiki/images/blame.png)
 
 Get an annotated version of the entire current file, or just the selected lines. (It's ugly now. I might fix it.)
+
+## Add files
+
+Chose from a list of modified files to stage for a commit.
+
+This looks exactly like the status display, so no picture here.
+
+## Commit
+
+After adding files, commit them all with a message.
 
 ## Quick Commit
 
