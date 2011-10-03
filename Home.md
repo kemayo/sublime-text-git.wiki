@@ -21,6 +21,8 @@ Package Control will automatically keep Git up to date with the latest version.
 
 First, you need to have `git` installed and in your `$PATH`. Afterwards you may need to restart Sublime Text 2 before the plugin will work.
 
+You may have to copy the `Git.sublime-settings` file to your User folder and change the `git_command` setting to the full path to `git` if it's not in the standard system path.
+
 ### OSX
 
     $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
