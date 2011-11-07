@@ -82,6 +82,14 @@ Show uncommitted changes in the current file or the whole repo. Displays with ap
 
 Get an annotated version of the entire current file, or just the selected lines. (It's ugly now. I might fix it.)
 
+## Annotate
+
+Let Sublime annotate your changes while you are working.
+
+![Annotation 1](http://i.imgur.com/C5wBq.png) ![Annotation 2](http://i.imgur.com/4O7rd.png) ![Annotation 3](http://i.imgur.com/KG0Jt.png)
+
+You need to add some custom theme scopes to make them appear in a different color than white. You can copy [these sample colors](https://gist.github.com/1344659) into your theme file, for example ".../Packages/Color Scheme - Default/Monokai.tmTheme"
+
 ## Add files
 
 Chose from a list of modified files to stage for a commit.
@@ -95,4 +103,3 @@ After adding files, commit them all with a message.
 ## Quick Commit
 
 Add and commit the current file, after asking for a message.
-
