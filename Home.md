@@ -45,6 +45,7 @@ This plugin has a few settings. If you create a file called `Git.sublime-setting
 
  * save_first: whether to save files before running any git operation
  * git_command: a path to your git binary if it's not in the $PATH available to Python (you'll get an error message if you need to set this)
+ * _(format for windows: "git_command": "c:/users/myuserdir/dev/git/bin/git.exe")_
 
 # What's supported?
 
