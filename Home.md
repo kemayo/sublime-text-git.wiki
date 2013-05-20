@@ -93,7 +93,7 @@ You need to add some custom theme scopes to make them appear in a different colo
 
 ## Add files
 
-Chose from a list of modified files to stage for a commit.
+Choose from a list of modified files to stage for a commit.
 
 This looks exactly like the status display, so no picture here.
 
