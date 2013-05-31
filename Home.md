@@ -94,8 +94,9 @@ You need to add some custom theme scopes to make them appear in a different colo
 ## Add files
 
 Choose from a list of modified files to stage for a commit.
+![Add files](https://dl.dropboxusercontent.com/u/2982840/add%20images%20st2git/Screenshot%20from%202013-05-31%2017%3A24%3A20.png)
 
-This looks exactly like the status display, so no picture here.
+Add files lets you choose which files to add. You can either choose individual files or you can choose to add all the files.
 
 ## Commit
 
