@@ -100,7 +100,7 @@ Add files lets you choose which files to add. You can either choose individual f
 
 ## Commit
 
-After adding files, commit them all with a message.
+After adding files, commit them all with a message. (Close the file without saving it to commit)
 
 ## Quick Commit
 
