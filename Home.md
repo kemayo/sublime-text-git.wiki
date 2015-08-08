@@ -55,7 +55,7 @@ This plugin has a few settings. If you create a file called `Git.sublime-setting
 
 ![Status display](wiki/images/status.png)
 
-Show the status of the repo. Chosing a file gives you a diff of it.
+Show the status of the repo. Choosing a file gives you a diff of it.
 
 ## Log viewing
 
