@@ -1,4 +1,4 @@
-# Sublime Text 2: git plugin
+# Sublime Text: git plugin
 
 I like being able to quickly ask my editor "what's the history of this file?", without having to jump to another window. This plugin implements just enough git commands to be useful to me at the moment.
 
