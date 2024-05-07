@@ -23,13 +23,13 @@ First, you need to have `git` installed and in your `$PATH`. Afterwards you may 
 
 ### OSX
 
-    $ cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages/
-    $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
+    $ cd ~/Library/Application\ Support/Sublime\ Text/Packages
+    $ git clone https://github.com/kemayo/sublime-text-git.git Git
 
 ### Linux (Ubuntu like distros)
 
     $ cd ~/.config/sublime-text-2/Packages/
-    $ git clone git://github.com/kemayo/sublime-text-2-git.git Git
+    $ git clone https://github.com/kemayo/sublime-text-git.git Git
 
 ### Windows 7:
 
