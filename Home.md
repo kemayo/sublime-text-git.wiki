@@ -23,6 +23,7 @@ First, you need to have `git` installed and in your `$PATH`. Afterwards you may 
 
 ### OSX
 
+    # some installs may have the version in the directory name: cd ~/Library/Application\ Support/Sublime\ Text\ 3
     $ cd ~/Library/Application\ Support/Sublime\ Text/Packages
     $ git clone https://github.com/kemayo/sublime-text-git.git Git
 
